@@ -1,0 +1,24 @@
+{
+    "name": "akza/akza",
+    "description": "Akza — self-hosted, instance-per-project admin panel & headless CMS for Laravel + Postgres.",
+    "type": "library",
+    "keywords": ["akza", "laravel", "admin-panel", "headless-cms", "cms", "postgres"],
+    "homepage": "https://akza.io",
+    "license": "AGPL-3.0-or-later",
+    "authors": [
+        { "name": "Anrail", "email": "anrail@akza.io", "homepage": "https://akza.io" }
+    ],
+    "support": {
+        "issues": "https://github.com/akzaio/akza/issues",
+        "source": "https://github.com/akzaio/akza"
+    },
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Akza\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
